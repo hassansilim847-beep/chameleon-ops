@@ -183,7 +183,7 @@
   "title": "Digital Marketing Client Account Manager (Remote)",
   "company": "Workfuel",
   "location": "Canada",
-  "url": "https://www.adzuna.ca/land/ad/5951627209?se=Tmee6tvs8RGETO7aVjyYsg&utm_medium=api&utm_source=86ee46a8&v=472FB8519CA4FE0EDBEC41963BEC9132772BD465",
+  "url": "https://www.adzuna.ca/land/ad/5951627209?se=qAzuXtzs8RGs7__DVouI5A&utm_medium=api&utm_source=86ee46a8&v=472FB8519CA4FE0EDBEC41963BEC9132772BD465",
   "posted": "2026-11-03T06:51:29Z",
   "match_score": 2,
   "source": "adzuna",
@@ -721,6 +721,18 @@
  },
  {
   "title": null,
+  "company": "Elevenlabs",
+  "location": "Sweden",
+  "url": "https://jobicy.com/jobs/164991-account-manager-nordics-2",
+  "posted": "2026-11-30",
+  "match_score": 4,
+  "source": "jobicy",
+  "easy_apply": "?",
+  "remote": true,
+  "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;"
+ },
+ {
+  "title": null,
   "company": "Horizon3.ai",
   "location": "USA",
   "url": "https://jobicy.com/jobs/164979-enterprise-account-executive-chicago-3",
@@ -826,17 +838,5 @@
   "easy_apply": "?",
   "remote": true,
   "description": "About Latent Health Latent is the enterprise pharmacy intelligence platform, powered by a clinical agentic engine, that enables health systems to grow their pharmacy operations and serve more patients. One engine works across the pharmacy journey to identify patients who qualify for care, improve medication access, capture eligible prescriptions and support patients throughout treatment. Latent’s&hellip;"
- },
- {
-  "title": null,
-  "company": "Later",
-  "location": "Canada,  USA",
-  "url": "https://jobicy.com/jobs/164923-senior-coordinator-talent-partnerships",
-  "posted": "2026-11-30",
-  "match_score": 4,
-  "source": "jobicy",
-  "easy_apply": "?",
-  "remote": true,
-  "description": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible investments. Built on a native, AI-powered platform and more than a decade of proprietary data—including&hellip;"
  }
 ]
